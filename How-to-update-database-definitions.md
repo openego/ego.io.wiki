@@ -1,5 +1,5 @@
 This is a how-to which to create/update SQLAlchemy (ORM) definitions for the postgreSQL database.
-It was taken from [#8](https://github.com/openego/ego.io/issues/8#issuecomment-302099463) which you can use as an example.
+It was taken from [#8](https://github.com/openego/ego.io/issues/8#issuecomment-302099463)
 
 0. **Create new branch**
 1. **Add Geoalchemy2's Geometry types to sqlacodegen**
@@ -38,17 +38,17 @@ Write table schemas for model_draft
 **Do not forget no stash your credentials!**
 
 3. **Bugfix: Add psql-specific modules / data types**
-Some datatypes are not written by sqlacodegen which are to be added manually (139780a7a976f8b6164fcf9d2a68ca71b1e54249).
+Some datatypes are not written by sqlacodegen which are to be added manually (example fix [here](https://github.com/openego/ego.io/pull/20/commits/139780a7a976f8b6164fcf9d2a68ca71b1e54249)).
 
 4. **Bugfix: Map reserved 'metadata' to 'meta_data**
-In EgoScenarioLog the attribute `metadata` is used. The attribute collides with the MetaData instance. So to avoid renaming the table column "metadata" in `model_draft.ego_scenario_log` (and accessing scripts) I mapped the table name using "meta_data" (e.g. [here](https://github.com/openego/ego.io/pull/20/commits/bcf51a74c9fff659dc865db7f2741a910c976844)).
+In EgoScenarioLog the attribute `metadata` is used. The attribute collides with the MetaData instance. So to avoid renaming the table column "metadata" in `model_draft.ego_scenario_log` (and accessing scripts) I mapped the table name using "meta_data" (example fix [here](https://github.com/openego/ego.io/pull/20/commits/bcf51a74c9fff659dc865db7f2741a910c976844)).
 
 5. **Bugfix: Tables ending with `Bus` are translated into `Bu`**
 No idea where this *Bu bug (see [here](https://github.com/openego/ego.io/issues/14#issuecomment-291530214)) comes from -> add missing `s`
 Occurrences: `model_draft.py` and `grid.py`
-(e.g. [here](https://github.com/openego/ego.io/pull/20/commits/573e7563231bd1c32ca45cd29d12a338e8e26a17), [here](https://github.com/openego/ego.io/pull/20/commits/5fcc006bf8fc8dc467466faebd4803e161574dfd), [here](https://github.com/openego/ego.io/pull/20/commits/7c175cbf4f994d72fccfafdce2b9f8645121d518))
+(example fix [here](https://github.com/openego/ego.io/pull/20/commits/573e7563231bd1c32ca45cd29d12a338e8e26a17), [here](https://github.com/openego/ego.io/pull/20/commits/5fcc006bf8fc8dc467466faebd4803e161574dfd), [here](https://github.com/openego/ego.io/pull/20/commits/7c175cbf4f994d72fccfafdce2b9f8645121d518))
 
-6. **Eventually adjust [setup.py](https://github.com/openego/ego.io/blob/dev/setup.py)** (e.g. [here](https://github.com/openego/ego.io/pull/20/commits/5a6038cd2ce76a94ac60963b2697fd3cdaeac7c4))
+6. **Eventually adjust [setup.py](https://github.com/openego/ego.io/blob/dev/setup.py)** (example [here](https://github.com/openego/ego.io/pull/20/commits/5a6038cd2ce76a94ac60963b2697fd3cdaeac7c4))
 7. **Test it**
 8. **Create pull request**
 And give it some time to be tested by other users. (**how long?**)
