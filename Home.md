@@ -5,3 +5,4 @@ This repository defines (DB-)interfaces used within the open_eGo project.
 
 **Guides**   
 [[How to update database definitions]]   
+[[How to release]]   
