@@ -48,12 +48,15 @@ No idea where this *Bu bug (see [here](https://github.com/openego/ego.io/issues/
 Occurrences: `model_draft.py` and `grid.py`
 (example fix [here](https://github.com/openego/ego.io/pull/20/commits/573e7563231bd1c32ca45cd29d12a338e8e26a17), [here](https://github.com/openego/ego.io/pull/20/commits/5fcc006bf8fc8dc467466faebd4803e161574dfd), [here](https://github.com/openego/ego.io/pull/20/commits/7c175cbf4f994d72fccfafdce2b9f8645121d518))
 
-6. **Eventually adjust [setup.py](https://github.com/openego/ego.io/blob/dev/setup.py)** (example [here](https://github.com/openego/ego.io/pull/20/commits/5a6038cd2ce76a94ac60963b2697fd3cdaeac7c4))
-7. **Test it**
-8. **Create pull request**
+6. **Bugfix: Missing representation of columns in EgoPfHvLoadPqSet.**
+The cause of error is unfortunately not known. (example fix [here](https://github.com/openego/ego.io/commit/6fc170aacf3d0acea896c0d7132ab4facdf4e9e8)) 
+
+7. **Eventually adjust [setup.py](https://github.com/openego/ego.io/blob/dev/setup.py)** (example [here](https://github.com/openego/ego.io/pull/20/commits/5a6038cd2ce76a94ac60963b2697fd3cdaeac7c4))
+8. **Test it**
+9. **Create pull request**
 And give it some time to be tested by other users. (**how long?**)
-9. **Merge pull request**
-9. **Release via PyPI**
+10. **Merge pull request**
+11. **Release via PyPI**
 If there're no objections and the pull request has been merged, it can be released via PyPI. (cf. [[How to release]]).
 
 If you stumble upon any issues with this How-To, please amend this documentation (you may create an issue).
