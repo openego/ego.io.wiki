@@ -56,7 +56,7 @@ The cause of error is unfortunately not known. (example fix [here](https://githu
 9. **Create pull request**
 And give it some time to be tested by other users. (**how long?**)
 10. **Merge pull request**
-11. **Release via PyPI**
-If there're no objections and the pull request has been merged, it can be released via PyPI. (cf. [[How to release]]).
+
+Further steps concerning the release see [[How to release]].
 
 If you stumble upon any issues with this How-To, please amend this documentation (you may create an issue).
