@@ -53,7 +53,7 @@ The cause of error is unfortunately not known. (example fix [here](https://githu
 
 7. **Eventually adjust [setup.py](https://github.com/openego/ego.io/blob/dev/setup.py)** (example [here](https://github.com/openego/ego.io/pull/20/commits/5a6038cd2ce76a94ac60963b2697fd3cdaeac7c4))
 8. **Test it**
-9. **Create pull request**
+9. **Create pull request (to dev)**
 And give it some time to be tested by other users. (**how long?**)
 10. **Merge pull request**
 
