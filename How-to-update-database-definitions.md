@@ -1,7 +1,7 @@
 This is a how-to which to create/update SQLAlchemy (ORM) definitions for the postgreSQL database.
 It was taken from [#8](https://github.com/openego/ego.io/issues/8#issuecomment-302099463)
 
-0. **Create new branch**
+0. **Create new branch**, e.g. `feature/release_v0.x.y`
 1. **Add Geoalchemy2's Geometry types to sqlacodegen**
 Geom columns are translated into NullTypes since sqlacodegen (v1.1.6) doesn't support geometry columns by default. To fix this you have to add the import of Geoalchemy2's Geometry type to codegen.py locally on your installation (e.g. in /usr/local/lib/python3.4/dist-packages/sqlacodegen/codegen.py): `from geoalchemy2 import Geometry` ([source](http://stackoverflow.com/questions/34594165/sqlacodegen-issue-with-geometry-type)).
 
@@ -53,9 +53,10 @@ The cause of error is unfortunately not known. (example fix [here](https://githu
 
 7. **Eventually adjust [setup.py](https://github.com/openego/ego.io/blob/dev/setup.py)** (example [here](https://github.com/openego/ego.io/pull/20/commits/5a6038cd2ce76a94ac60963b2697fd3cdaeac7c4))
 8. **Test it**
-9. **Create pull request (to dev)**
+9. **Create pull request (to `dev`)**
 And give it some time to be tested by other users. (**how long?**)
 10. **Merge pull request**
+11. Delete obsolete branch `feature/release_v0.x.y`
 
 Further steps concerning the release see [[How to release]].
 
