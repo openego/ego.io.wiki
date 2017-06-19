@@ -40,8 +40,9 @@ Write table schemas for model_draft
 3. **Bugfix: Add psql-specific modules / data types**
 Some datatypes are not written by sqlacodegen which are to be added manually (example fix [here](https://github.com/openego/ego.io/pull/20/commits/139780a7a976f8b6164fcf9d2a68ca71b1e54249)).
 
-4. **Bugfix: Map reserved 'metadata' to 'meta_data**
-In EgoScenarioLog the attribute `metadata` is used. The attribute collides with the MetaData instance. So to avoid renaming the table column "metadata" in `model_draft.ego_scenario_log` (and accessing scripts) I mapped the table name using "meta_data" (example fix [here](https://github.com/openego/ego.io/pull/20/commits/bcf51a74c9fff659dc865db7f2741a910c976844)).
+4. _**Bugfix: Map reserved 'metadata' to 'meta_data**
+In EgoScenarioLog the attribute `metadata` is used. The attribute collides with the MetaData instance. So to avoid renaming the table column "metadata" in `model_draft.ego_scenario_log` (and accessing scripts) I mapped the table name using "meta_data" (example fix [here](https://github.com/openego/ego.io/pull/20/commits/bcf51a74c9fff659dc865db7f2741a910c976844))._
+**UPDATE: Should be fixed, please re-check in next run and if so, delete this paragraph.**
 
 5. **Bugfix: Tables ending with `Bus` are translated into `Bu`**
 No idea where this *Bu bug (see [here](https://github.com/openego/ego.io/issues/14#issuecomment-291530214)) comes from -> add missing `s`
