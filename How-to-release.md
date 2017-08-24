@@ -2,7 +2,7 @@ _**(DRAFT, PLEASE AMEND)**_
 
 0. Re-Check setup.py
    1. (more details here)
-1. Create pull request (to `master`)
+1. Create pull request (to `dev`)
 2. Merge or let someone else merge it
 3. Create a [release tag](https://github.com/openego/ego.io/releases) on `master`
 4. Release via [PyPI](https://pypi.python.org/pypi/egoio) (if you don't have permissions for this repo, ask someone who does)
