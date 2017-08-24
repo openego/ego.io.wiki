@@ -51,6 +51,7 @@ Occurrences: `model_draft.py` and `grid.py`
 
 6. **Bugfix: Missing representation of columns in EgoPfHvLoadPqSet.**
 The cause of error is unfortunately not known. (example fix [here](https://github.com/openego/ego.io/commit/6fc170aacf3d0acea896c0d7132ab4facdf4e9e8)) 
+**UPDATE: Works now. Please re-check in next run and if so, delete this paragraph.**
 
 7. **Adjust [setup.py](https://github.com/openego/ego.io/blob/dev/setup.py)** (example [here](https://github.com/openego/ego.io/pull/20/commits/5a6038cd2ce76a94ac60963b2697fd3cdaeac7c4))
 8. **Test it**
