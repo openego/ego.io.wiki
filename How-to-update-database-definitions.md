@@ -48,7 +48,8 @@ In EgoScenarioLog the attribute `metadata` is used. The attribute collides with 
 5. **Bugfix: Tables ending with `Bus` are translated into `Bu`**
 No idea where this *Bu bug (see [here](https://github.com/openego/ego.io/issues/14#issuecomment-291530214)) comes from -> add missing `s`
 Occurrences: `model_draft.py` and `grid.py`
-(example fix [here](https://github.com/openego/ego.io/pull/20/commits/573e7563231bd1c32ca45cd29d12a338e8e26a17), [here](https://github.com/openego/ego.io/pull/20/commits/5fcc006bf8fc8dc467466faebd4803e161574dfd), [here](https://github.com/openego/ego.io/pull/20/commits/7c175cbf4f994d72fccfafdce2b9f8645121d518))
+(example fix [here](https://github.com/openego/ego.io/pull/20/commits/573e7563231bd1c32ca45cd29d12a338e8e26a17), [here](https://github.com/openego/ego.io/pull/20/commits/5fcc006bf8fc8dc467466faebd4803e161574dfd), [here](https://github.com/openego/ego.io/pull/20/commits/7c175cbf4f994d72fccfafdce2b9f8645121d518)) \
+**Update** occurrences can be identified by searching project-wide for "Bu'" and "Bu(" (_please amend list_)
 
 6. **Bugfix: Missing representation of columns in EgoPfHvLoadPqSet.**
 The cause of error is unfortunately not known. (example fix [here](https://github.com/openego/ego.io/commit/6fc170aacf3d0acea896c0d7132ab4facdf4e9e8)) 
