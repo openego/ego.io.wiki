@@ -8,6 +8,7 @@ Geom columns are translated into NullTypes since sqlacodegen (v1.1.6) doesn't su
 2. **Run [codegen](https://github.com/openego/ego.io/blob/dev/egoio/tools/sqlacodegen_oedb.sh)**
 Add user, pass, server and port to script and run.
 I got some warnings which I ignored (not sure if there will result any problems..):
+**Hint** run the shell script from inside your virtual environment.
 ```
 Write table schemas for demand
 Write table schemas for economic
