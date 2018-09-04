@@ -2,8 +2,8 @@ This is a how-to which to create/update SQLAlchemy (ORM) definitions for the pos
 It was taken from [#8](https://github.com/openego/ego.io/issues/8#issuecomment-302099463)
 
 0. **Create new branch**, e.g. `feature/release_v0.x.y`
-1. ~~**Add Geoalchemy2's Geometry types to sqlacodegen**
-Geom columns are translated into NullTypes since sqlacodegen (v1.1.6) doesn't support geometry columns by default. To fix this you have to add the import of Geoalchemy2's Geometry type to codegen.py locally on your installation (e.g. in /usr/local/lib/python3.4/dist-packages/sqlacodegen/codegen.py): `from geoalchemy2 import Geometry` ([source](http://stackoverflow.com/questions/34594165/sqlacodegen-issue-with-geometry-type)).~~ resolved in v2.0
+1. **Install [sqlacodegen 2.0.0](https://pypi.org/project/sqlacodegen/)**
+If not already installed, you have to install sqlacodegen via pip. It is important to take version 2.0.0 (or higher)
 
 2. **Run [codegen](https://github.com/openego/ego.io/blob/dev/egoio/tools/sqlacodegen_oedb.sh)**
 Add user, pass, server and port to script and run.
