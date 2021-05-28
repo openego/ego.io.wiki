@@ -1,3 +1,5 @@
+**OUTDATED! See example from [oemof](https://github.com/oemof/oemof/wiki/How-to-release)**
+
 1. Checkout `dev`
 2. Re-Check setup.py
    1. Set version no. if not already happened
@@ -13,5 +15,3 @@
    3. Use `python3 setup.py register sdist upload` to register and upload package to PyPI.
 8. Merge `master` into `dev`
 9. Adjust setup.py of `dev`: Set new version no. for next release (in case it's already defined)
-
-See also: Example from [oemof](https://github.com/oemof/oemof/wiki/How-to-release)
